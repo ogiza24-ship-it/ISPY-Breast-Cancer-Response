@@ -1,0 +1,13 @@
+stratum,arm,OR,lo,hi,p
+HER2−,Paclitaxel + ABT 888 + Carboplatin,2.75,1.432,5.282,0.002
+HER2−,Paclitaxel + AMG 386,2.08,1.156,3.743,0.015
+HER2−,Paclitaxel + Ganetespib,1.612,0.865,3.007,0.133
+HER2−,Paclitaxel + Ganitumab,1.321,0.708,2.465,0.381
+HER2−,Paclitaxel + MK-2206,1.813,0.895,3.67,0.098
+HER2−,Paclitaxel + Neratinib,1.813,0.866,3.795,0.115
+HER2−,Paclitaxel + Pembrolizumab,4.336,2.258,8.33,0.0
+HER2+,Paclitaxel + AMG 386 + Trastuzumab,1.255,0.325,4.848,0.742
+HER2+,Paclitaxel + MK-2206 + Trastuzumab,2.393,0.801,7.152,0.118
+HER2+,Paclitaxel + Neratinib,2.073,0.773,5.558,0.147
+HER2+,Paclitaxel + Pertuzumab + Trastuzumab,4.249,1.472,12.259,0.007
+HER2+,T-DM1 + Pertuzumab,3.822,1.351,10.809,0.011

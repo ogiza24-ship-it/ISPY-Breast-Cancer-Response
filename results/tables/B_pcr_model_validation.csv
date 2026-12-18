@@ -1,0 +1,4 @@
+model,AUC apparent,Brier apparent,Cal. slope apparent,AUC corrected,Brier corrected,Cal. slope corrected
+M0 Clinical,0.754,0.161,1.0,0.738,0.169,0.925
+M1 + Early change,0.78,0.152,1.0,0.764,0.161,0.913
+M2 + Inter-regimen change,0.795,0.147,1.0,0.78,0.155,0.924

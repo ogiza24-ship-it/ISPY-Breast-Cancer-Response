@@ -1,0 +1,3 @@
+model,C_index
+pCR + subtype + age,0.675
++ inter-regimen MRI change,0.7

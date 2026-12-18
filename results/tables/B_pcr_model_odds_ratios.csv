@@ -1,0 +1,12 @@
+model,term,OR,lo,hi,p
+M0 Clinical,Subtype: HER2+,9.456,3.681,24.293,0.0
+M0 Clinical,Subtype: Triple negative,6.114,2.242,16.672,0.0
+M0 Clinical,Baseline LD (per cm),0.907,0.804,1.024,0.116
+M1 + Early change,Subtype: HER2+,10.248,3.868,27.154,0.0
+M1 + Early change,Subtype: Triple negative,5.608,2.01,15.647,0.001
+M1 + Early change,Baseline LD (per cm),0.901,0.797,1.018,0.095
+M1 + Early change,Early LD change (per +10%),0.766,0.627,0.935,0.009
+M2 + Inter-regimen change,Subtype: HER2+,8.641,3.283,22.742,0.0
+M2 + Inter-regimen change,Subtype: Triple negative,5.286,1.877,14.884,0.002
+M2 + Inter-regimen change,Baseline LD (per cm),0.897,0.79,1.018,0.092
+M2 + Inter-regimen change,Inter-regimen LD change (per +10%),0.808,0.711,0.918,0.001

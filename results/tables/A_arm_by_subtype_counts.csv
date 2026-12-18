@@ -1,0 +1,14 @@
+Arm,HR+/HER2−,HR−/HER2−,HR+/HER2+,HR−/HER2+
+Paclitaxel,95,83,0,0
+Paclitaxel + ABT 888 + Carboplatin,32,38,0,0
+Paclitaxel + AMG 386,62,53,0,0
+Paclitaxel + AMG 386 + Trastuzumab,0,0,15,4
+Paclitaxel + Ganetespib,48,45,0,0
+Paclitaxel + Ganitumab,58,48,0,0
+Paclitaxel + MK-2206,28,32,0,0
+Paclitaxel + MK-2206 + Trastuzumab,0,0,16,18
+Paclitaxel + Neratinib,18,32,42,22
+Paclitaxel + Pembrolizumab,40,29,0,0
+Paclitaxel + Pertuzumab + Trastuzumab,0,0,29,15
+Paclitaxel + Trastuzumab,0,0,19,12
+T-DM1 + Pertuzumab,0,0,35,17

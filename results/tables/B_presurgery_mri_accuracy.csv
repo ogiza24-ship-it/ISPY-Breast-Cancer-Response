@@ -1,0 +1,5 @@
+metric,estimate,lo,hi,k,n
+Sensitivity (MRI CR among pCR),50.0,37.1,62.9,27,54
+Specificity (MRI residual among no pCR),87.3,81.1,91.7,131,150
+PPV (pCR among MRI CR),58.7,44.3,71.7,27,46
+NPV (no pCR among MRI residual),82.9,76.3,88.0,131,158

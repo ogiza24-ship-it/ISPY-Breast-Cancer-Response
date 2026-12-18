@@ -1,0 +1,4 @@
+subtype,n,events,pcr_n,pcr_events,HR,lo,hi,note
+HR+/HER2−,92,18,8,0,,,,not estimable: no events after pCR
+HER2+,66,20,30,6,0.485,0.186,1.264,
+Triple negative,49,16,18,2,0.194,0.044,0.856,

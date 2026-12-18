@@ -1,0 +1,14 @@
+# Raw data are downloaded separately (see data/README.md)
+data/*
+!data/README.md
+*.numbers
+
+# Local environment and editor files
+.vscode/
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+
+# Archive of earlier drafts (local only)
+_old/

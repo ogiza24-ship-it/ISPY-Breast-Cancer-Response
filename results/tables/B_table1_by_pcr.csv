@@ -1,0 +1,10 @@
+Characteristic,Overall,No pCR,pCR,p
+N,210,154,56,
+"Age, years, median (IQR)",49 (42–54),50 (43–56),47 (41–51),0.048
+"Baseline MRI LD, mm, median (IQR)",68 (47–88),70 (46–90),60 (48–80),0.219
+"Early LD change, %, median (IQR)",-8 (-18–0),-6 (-15–0),-15 (-27–-4),0.002
+"Inter-regimen LD change, %, median (IQR)",-29 (-49–-14),-26 (-44–-10),-47 (-68–-20),<0.001
+"Subtype, n (%)",,,,<0.001
+   HR+/HER2−,93 (44%),85 (55%),8 (14%),
+   HER2+,66 (31%),36 (23%),30 (54%),
+   Triple negative,51 (24%),33 (21%),18 (32%),
