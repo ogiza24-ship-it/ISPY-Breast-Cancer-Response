@@ -8,7 +8,7 @@ In neoadjuvant therapy, breast cancer is treated with systemic therapy *before* 
 2. **Can MRI during treatment tell us early who will reach pCR?** (I-SPY1, n = 221, four MRI timepoints)
 3. **Does pCR translate into longer recurrence-free survival?** (I-SPY1, median follow-up 3.8 years)
 
-The analyses are implemented in **Python** and, in parallel, in **SAS** (`PROC LOGISTIC`, `PROC MIXED`, `PROC LIFETEST`, `PROC PHREG`, `PROC MULTTEST`; see [`sas/`](sas/README.md)).
+The analyses are implemented in **Python** and, in parallel, in **SAS** (`PROC LOGISTIC`, `PROC MIXED`, `PROC LIFETEST`, `PROC PHREG`, `PROC MULTTEST`; see [`sas/`](sas/README.md)). The SAS part also includes a clinical-trial style package: ADaM-style datasets, macro-driven TLFs and independent QC by double programming.
 
 The emphasis is on **getting the statistics right**: subtype-specific comparisons instead of pooled rankings, multiplicity control, Bayesian probabilities alongside p-values, internal validation and calibration of prediction models, decision-curve analysis, and a landmark design that avoids immortal-time bias.
 
@@ -193,7 +193,10 @@ pCR is known only after surgery. Comparing survival from the start of chemothera
 ├── sas/                           ← SAS 9.4 implementation (SAS OnDemand for Academics)
 │   ├── 00_setup_import.sas
 │   ├── 01_ispy2_treatment_response.sas
-│   └── 02_ispy1_mri_response_survival.sas
+│   ├── 02_ispy1_mri_response_survival.sas
+│   ├── 11_adam_ispy1.sas          ← ADaM-style ADSL and ADTTE
+│   ├── 12_tlf_ispy1.sas           ← macro-driven tables, figure and listing (RTF/PDF)
+│   └── 13_qc_double_programming.sas  ← independent QC with PROC COMPARE
 └── results/
     ├── figures/                   ← all figures used in this report
     └── tables/                    ← all result tables (CSV)
