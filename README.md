@@ -8,6 +8,8 @@ In neoadjuvant therapy, breast cancer is treated with systemic therapy *before* 
 2. **Can MRI during treatment tell us early who will reach pCR?** (I-SPY1, n = 221, four MRI timepoints)
 3. **Does pCR translate into longer recurrence-free survival?** (I-SPY1, median follow-up 3.8 years)
 
+The analyses are implemented in **Python** and, in parallel, in **SAS** (`PROC LOGISTIC`, `PROC MIXED`, `PROC LIFETEST`, `PROC PHREG`, `PROC MULTTEST`; see [`sas/`](sas/README.md)).
+
 The emphasis is on **getting the statistics right**: subtype-specific comparisons instead of pooled rankings, multiplicity control, Bayesian probabilities alongside p-values, internal validation and calibration of prediction models, decision-curve analysis, and a landmark design that avoids immortal-time bias.
 
 ---
@@ -187,6 +189,10 @@ pCR is known only after surgery. Comparing survival from the start of chemothera
 ├── notebooks/                     ← the same analyses as executed Jupyter notebooks
 │   ├── 01_ispy2_treatment_response.ipynb
 │   └── 02_ispy1_mri_response_survival.ipynb
+├── sas/                           ← SAS 9.4 implementation (SAS OnDemand for Academics)
+│   ├── 00_setup_import.sas
+│   ├── 01_ispy2_treatment_response.sas
+│   └── 02_ispy1_mri_response_survival.sas
 └── results/
     ├── figures/                   ← all figures used in this report
     └── tables/                    ← all result tables (CSV)
@@ -202,6 +208,8 @@ python -m pip install -r requirements.txt
 python analysis/01_ispy2_treatment_response.py
 python analysis/02_ispy1_mri_response_survival.py
 ```
+
+For the SAS version, see [`sas/README.md`](sas/README.md).
 
 Each script finds the `data/` folder itself and writes figures and tables to `results/`. In VS Code, the `# %%` markers allow running cell by cell in the Interactive Window. The notebooks in `notebooks/` contain the same code with saved outputs.
 
@@ -219,4 +227,4 @@ Tested with Python 3.13, pandas 2.3, statsmodels 0.15, scikit-learn 1.9 and life
 ## Author
 
 **Olgica Zaric**
-Biostatistics and data analytics portfolio: Python, statistical modelling, clinical trial data.
+Biostatistics and data analytics portfolio: Python, SAS, statistical modelling, clinical trial data.
