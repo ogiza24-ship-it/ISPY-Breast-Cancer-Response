@@ -58,6 +58,11 @@ data ispy.ispy2;
   else             control = "Paclitaxel";
   is_control = (Arm = control);
 
+  /* Text codes for "missing" in the Excel file ("NA", "NULL") are set to missing,
+     as pandas does by default in the Python version */
+  if upcase(strip(Race)) in ("NA", "NULL", "N/A") then Race = "";
+  if upcase(strip(menopausal_status)) in ("NA", "NULL", "N/A") then menopausal_status = "";
+
   /* Harmonise free-text menopausal status (7 spellings -> 5 categories) */
   ms = lowcase(strip(menopausal_status));
   if missing(ms)                 then meno = "";

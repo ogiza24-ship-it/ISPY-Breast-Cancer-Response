@@ -110,6 +110,7 @@ Three nested logistic models were pre-specified, each with at most 4 degrees of 
 | M2 + Inter-regimen MRI | M0 + % change after first regimen | **0.78** | **0.155** | 0.92 |
 
 - Adding inter-regimen shrinkage improved fit: likelihood-ratio p < 0.001. The odds ratio was 0.81 per 10 percentage points *less* shrinkage, and the AUC gain was +0.044 (bootstrap 95% CI +0.005 to +0.099).
+- The DeLong test on the same AUC difference (SAS `ROCCONTRAST`) gave p = 0.10. For nested models the likelihood-ratio test is the appropriate and more powerful test of added value; DeLong comparisons of nested models are known to be conservative. Taken together, mid-treatment MRI clearly carries independent information, but the gain in discrimination is modest.
 - A restricted cubic spline showed no evidence of non-linearity (p = 0.61).
 - Performance was corrected for optimism with **500 bootstrap refits**. Curves use out-of-sample predictions from 20 × repeated 5-fold cross-validation.
 
@@ -146,7 +147,7 @@ pCR is known only after surgery. Comparing survival from the start of chemothera
 
 **Model checks.** Schoenfeld residuals flagged non-proportional hazards for triple-negative vs HR+/HER2− (p = 0.022), which reflects the early-recurrence pattern of triple-negative disease. Subtype was therefore handled by **stratification** (a separate baseline hazard per subtype), after which no violation remained for pCR.
 
-**By subtype (descriptive).** The pCR hazard ratio was 0.19 (0.04–0.86) in triple-negative and 0.49 (0.19–1.26) in HER2+ disease. In HR+/HER2− it was not estimable, because none of the 8 patients with pCR had an event. The interaction test was not significant (p = 0.33), although it had very low power.
+**By subtype (descriptive).** The pCR hazard ratio was 0.19 (0.04–0.86) in triple-negative and 0.49 (0.19–1.26) in HER2+ disease. In HR+/HER2− the ordinary hazard ratio was not estimable, because none of the 8 patients with pCR had an event. Firth's penalised likelihood (SAS) gives HR 0.29 with a profile-likelihood CI of 0.002–2.1, which is uninformative. The interaction test was not significant (p = 0.33), although it had very low power.
 
 ---
 
@@ -210,6 +211,8 @@ python analysis/02_ispy1_mri_response_survival.py
 ```
 
 For the SAS version, see [`sas/README.md`](sas/README.md).
+
+**Cross-validation of the two implementations.** The SAS programs reproduce the Python results: identical odds ratios, risk differences, Newcombe intervals, Holm/BH-adjusted p-values, Kaplan–Meier estimates and Cox hazard ratios. Bayesian probabilities agree within Monte Carlo error (±0.003).
 
 Each script finds the `data/` folder itself and writes figures and tables to `results/`. In VS Code, the `# %%` markers allow running cell by cell in the Interactive Window. The notebooks in `notebooks/` contain the same code with saved outputs.
 
